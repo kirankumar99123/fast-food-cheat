@@ -6,7 +6,7 @@ The dashboard analyses 8,000 fast-food orders across popular chains and shows ho
 
 📸 Dashboard Preview
 
-![Dashboard Preview](Screenshot2026-12-03 184639.png)
+![Dashboard Preview](Screenshot2026-12-03184639.png)
 
 Dashboard Preview
 
